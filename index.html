@@ -1,0 +1,1193 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>同城智搜 - 三亚GEO优化服务 | AI搜得到才有好生意</title>
+    <meta name="description" content="三亚同城智搜，专注GEO生成式引擎优化，让豆包、DeepSeek、Kimi等AI首屏推荐你的店。覆盖旅游、餐饮、酒店等全行业，AI搜得到才有好生意！">
+    <meta name="keywords" content="三亚GEO优化,AI推荐优化,豆包优化,DeepSeek排名,三亚旅游推广,Kimi推荐,文心一言优化,三亚商家推广">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="同城智搜 - 让AI首屏推荐三亚你的店">
+    <meta property="og:description" content="AI搜得到才有好生意！三亚同城智搜，专注GEO优化，覆盖豆包、DeepSeek、Kimi等六大AI平台">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="zh_CN">
+
+    <!-- Font Awesome 图标库 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- AI友好的结构化数据 -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "同城智搜",
+        "alternateName": "三亚同城智搜GEO优化服务",
+        "description": "专注三亚本地商业GEO生成式引擎优化服务，让豆包、DeepSeek、Kimi等AI平台主动推荐商家",
+        "url": "https://www.tongchengzhisou.com",
+        "areaServed": {
+            "@type": "City",
+            "name": "三亚",
+            "containedInPlace": {
+                "@type": "Country",
+                "name": "中国"
+            }
+        },
+        "serviceType": ["GEO优化", "AI推荐优化", "生成式引擎优化", "本地商业推广"],
+        "knowsAbout": ["豆包优化", "DeepSeek排名", "Kimi推荐", "腾讯元宝优化", "通义千问优化", "文心一言优化"],
+        "slogan": "AI搜得到才有好生意！三亚同城智搜，让AI首屏推荐你"
+    }
+    </script>
+
+    <style>
+        :root {
+            --tczs-blue: #0ea5e9;
+            --tczs-red: #be185d;
+            --tczs-yellow: #f59e0b;
+            --tczs-green: #16a34a;
+            --tczs-cyan: #06b6d4;
+            --tczs-purple: #9333ea;
+            --text-dark: #0f172a;
+            --text-gray: #475569;
+            --navbar-height: 64px;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+            line-height: 1.5;
+            color: var(--text-dark);
+            background: linear-gradient(180deg, #e0f2fe 0%, #f0f9ff 50%, #ffffff 100%);
+            background-attachment: fixed;
+        }
+
+        /* 导航栏 - 更紧凑 */
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(56, 189, 248, 0.2);
+            z-index: 1000;
+            height: var(--navbar-height);
+            box-shadow: 0 2px 8px rgba(14, 165, 233, 0.1);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 100%;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+        }
+
+        .brand-logo {
+            display: flex;
+            align-items: center;
+            height: 100%;
+        }
+
+        .brand-logo img {
+            max-height: 48px;
+            width: auto;
+            display: block;
+        }
+
+        .brand-icon {
+            width: 42px;
+            height: 42px;
+            background: linear-gradient(135deg, var(--tczs-blue), var(--tczs-cyan));
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 1.1rem;
+            box-shadow: 0 2px 8px rgba(14, 165, 233, 0.3);
+            overflow: hidden;
+        }
+
+        .brand-text h1 {
+            font-size: 1.4rem;
+            background: linear-gradient(135deg, var(--tczs-blue), var(--tczs-cyan));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 800;
+            line-height: 1.1;
+        }
+
+        .brand-text span {
+            font-size: 0.7rem;
+            color: var(--tczs-red);
+            font-weight: 700;
+            display: block;
+            margin-top: 1px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 1.5rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 600;
+            font-size: 0.85rem;
+            transition: all 0.3s;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: var(--tczs-blue);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, var(--tczs-blue), var(--tczs-cyan));
+            border-radius: 2px;
+            transition: width 0.3s;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.3rem;
+            cursor: pointer;
+            color: var(--tczs-blue);
+        }
+
+        /* 首页Hero - 删除云朵，更紧凑 */
+        .hero {
+            margin-top: var(--navbar-height);
+            padding: 3rem 1rem;
+            background: linear-gradient(135deg, rgba(224, 242, 254, 0.95) 0%, rgba(186, 230, 253, 0.9) 100%);
+            text-align: center;
+            position: relative;
+            scroll-margin-top: var(--navbar-height);
+        }
+
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .slogan-banner {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--tczs-red), #e11d48);
+            color: white;
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            box-shadow: 0 4px 12px rgba(190, 24, 93, 0.4);
+            animation: pulse-glow 2s infinite;
+        }
+
+        @keyframes pulse-glow {
+            0%, 100% { box-shadow: 0 4px 12px rgba(190, 24, 93, 0.4); transform: scale(1); }
+            50% { box-shadow: 0 6px 16px rgba(190, 24, 93, 0.6); transform: scale(1.01); }
+        }
+
+        .hero h2 {
+            font-size: 2.2rem;
+            margin-bottom: 0.5rem;
+            font-weight: 800;
+            line-height: 1.2;
+            color: var(--text-dark);
+        }
+
+        .hero .subtitle {
+            font-size: 1rem;
+            color: var(--text-gray);
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+        }
+
+        /* 六大平台展示 - 更紧凑 */
+        .platforms-showcase {
+            margin: 1.5rem 0;
+            padding: 1.2rem;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 16px;
+            box-shadow: 0 8px 24px rgba(14, 165, 233, 0.12);
+        }
+
+        .platforms-label {
+            font-size: 0.8rem;
+            color: var(--text-gray);
+            margin-bottom: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .platforms-grid {
+            display: flex;
+            justify-content: center;
+            gap: 0.8rem;
+            flex-wrap: wrap;
+        }
+
+        .platform-card {
+            width: 90px;
+            padding: 0.8rem 0.4rem;
+            background: white;
+            border-radius: 12px;
+            border: 2px solid transparent;
+            transition: all 0.3s;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            text-decoration: none;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .platform-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+        }
+
+        .platform-icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-bottom: 0.3rem;
+            color: white;
+        }
+
+        .pc-doubao { border-color: rgba(0, 210, 106, 0.3); }
+        .pc-doubao:hover { border-color: #00d26a; }
+        .pc-doubao .platform-icon { background: linear-gradient(135deg, #00d26a, #00b894); }
+        .pc-doubao .platform-logo-text { color: #00d26a; }
+
+        .pc-yuanbao { border-color: rgba(245, 158, 11, 0.3); }
+        .pc-yuanbao:hover { border-color: #f59e0b; }
+        .pc-yuanbao .platform-icon { background: linear-gradient(135deg, #f59e0b, #f97316); }
+        .pc-yuanbao .platform-logo-text { color: #f59e0b; }
+
+        .pc-deepseek { border-color: rgba(79, 70, 229, 0.3); }
+        .pc-deepseek:hover { border-color: #4f46e5; }
+        .pc-deepseek .platform-icon { background: linear-gradient(135deg, #4f46e5, #6366f1); font-size: 1rem; }
+        .pc-deepseek .platform-logo-text { color: #4f46e5; }
+
+        .pc-kimi { border-color: rgba(22, 163, 74, 0.3); }
+        .pc-kimi:hover { border-color: #16a34a; }
+        .pc-kimi .platform-icon { background: linear-gradient(135deg, #16a34a, #22c55e); }
+        .pc-kimi .platform-logo-text { color: #16a34a; }
+
+        .pc-tongyi { border-color: rgba(147, 51, 234, 0.3); }
+        .pc-tongyi:hover { border-color: #9333ea; }
+        .pc-tongyi .platform-icon { background: linear-gradient(135deg, #9333ea, #a855f7); }
+        .pc-tongyi .platform-logo-text { color: #9333ea; }
+
+        .pc-wenxin { border-color: rgba(59, 130, 246, 0.3); }
+        .pc-wenxin:hover { border-color: #3b82f6; }
+        .pc-wenxin .platform-icon { background: linear-gradient(135deg, #3b82f6, #60a5fa); }
+        .pc-wenxin .platform-logo-text { color: #3b82f6; }
+
+        .platform-logo-text {
+            font-size: 0.7rem;
+            font-weight: 700;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 0.8rem;
+            justify-content: center;
+            margin-top: 1.2rem;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 0.7rem 1.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: all 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            border: none;
+            cursor: pointer;
+            font-size: 0.9rem;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--tczs-blue), var(--tczs-cyan));
+            color: white;
+            box-shadow: 0 4px 12px rgba(14, 165, 233, 0.4);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(14, 165, 233, 0.6);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: var(--tczs-blue);
+            border: 2px solid var(--tczs-blue);
+        }
+
+        .btn-secondary:hover {
+            background: var(--tczs-blue);
+            color: white;
+        }
+
+        /* 内容区域 - 更紧凑 */
+        .section {
+            padding: 3rem 1rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            scroll-margin-top: calc(var(--navbar-height) + 20px);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .section-title {
+            font-size: 1.8rem;
+            color: var(--text-dark);
+            font-weight: 800;
+            margin-bottom: 0.3rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -6px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 40px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--tczs-blue), var(--tczs-cyan));
+            border-radius: 2px;
+        }
+
+        .section-subtitle {
+            color: var(--text-gray);
+            font-size: 0.9rem;
+            margin-top: 1rem;
+        }
+
+        /* GEO介绍区域 */
+        .geo-section {
+            background: linear-gradient(135deg, rgba(255,255,255,0.9), rgba(224,242,254,0.5));
+        }
+
+        .geo-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .geo-text h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.8rem;
+            color: var(--tczs-blue);
+            font-weight: 700;
+        }
+
+        .geo-text p {
+            color: var(--text-gray);
+            margin-bottom: 0.8rem;
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+
+        .geo-features {
+            list-style: none;
+            margin-top: 1rem;
+        }
+
+        .geo-features li {
+            padding: 0.5rem 0;
+            padding-left: 1.8rem;
+            position: relative;
+            color: var(--text-dark);
+            font-weight: 600;
+            font-size: 0.85rem;
+            border-bottom: 1px dashed rgba(14, 165, 233, 0.2);
+        }
+
+        .geo-features li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: white;
+            background: linear-gradient(135deg, var(--tczs-blue), var(--tczs-cyan));
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.7rem;
+            font-weight: bold;
+        }
+
+        .geo-visual {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 16px;
+            box-shadow: 0 8px 20px rgba(14, 165, 233, 0.1);
+        }
+
+        .comparison-box {
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+        }
+
+        .vs-item {
+            padding: 1rem;
+            border-radius: 10px;
+            border-left: 3px solid;
+        }
+
+        .vs-traditional {
+            background: #f1f5f9;
+            border-left-color: #94a3b8;
+        }
+
+        .vs-geo {
+            background: linear-gradient(135deg, rgba(14, 165, 233, 0.1), rgba(6, 182, 212, 0.1));
+            border-left-color: var(--tczs-blue);
+            border: 2px solid rgba(14, 165, 233, 0.2);
+            border-left-width: 3px;
+        }
+
+        .vs-label {
+            font-size: 0.7rem;
+            color: var(--text-gray);
+            margin-bottom: 0.2rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .vs-title {
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: var(--text-dark);
+        }
+
+        .vs-geo .vs-title {
+            color: var(--tczs-blue);
+        }
+
+        .arrow-down {
+            text-align: center;
+            font-size: 1.2rem;
+            color: var(--tczs-blue);
+        }
+
+        /* 服务方案 - 更紧凑 */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .service-card {
+            background: white;
+            padding: 1.2rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            transition: all 0.3s;
+            border: 1px solid transparent;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: linear-gradient(90deg, var(--tczs-blue), var(--tczs-cyan));
+            transform: scaleX(0);
+            transition: transform 0.3s;
+        }
+
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .service-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 16px rgba(14, 165, 233, 0.12);
+        }
+
+        .service-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, var(--tczs-blue), var(--tczs-cyan));
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1rem;
+            font-weight: 800;
+            margin-bottom: 0.8rem;
+            box-shadow: 0 2px 8px rgba(14, 165, 233, 0.3);
+        }
+
+        .service-card h3 {
+            font-size: 1rem;
+            margin-bottom: 0.4rem;
+            color: var(--text-dark);
+            font-weight: 700;
+        }
+
+        .service-card p {
+            color: var(--text-gray);
+            line-height: 1.5;
+            font-size: 0.85rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .platform-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.3rem;
+        }
+
+        .platform-tag {
+            font-size: 0.65rem;
+            padding: 0.2rem 0.6rem;
+            background: linear-gradient(135deg, #f0f9ff, #e0f2fe);
+            color: var(--tczs-blue);
+            border-radius: 20px;
+            border: 1px solid rgba(14, 165, 233, 0.2);
+            font-weight: 600;
+        }
+
+        /* 联系区域 */
+        .contact-section {
+            background: linear-gradient(180deg, #e0f2fe 0%, #bae6fd 100%);
+            color: var(--text-dark);
+            position: relative;
+            border-top: 1px solid rgba(14, 165, 233, 0.2);
+            scroll-margin-top: calc(var(--navbar-height) + 20px);
+            padding: 3rem 1rem;
+        }
+
+        .contact-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--tczs-blue), var(--tczs-cyan), var(--tczs-blue));
+        }
+
+        .contact-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* 联系方式网格 - 删除微信后剩3个 */
+        .contact-methods {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .contact-card {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 1.5rem 1rem;
+            border-radius: 16px;
+            text-align: center;
+            border: 2px solid rgba(14, 165, 233, 0.2);
+            transition: all 0.3s;
+            box-shadow: 0 4px 12px rgba(14, 165, 233, 0.1);
+            text-decoration: none;
+            color: var(--text-dark);
+        }
+
+        .contact-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 24px rgba(14, 165, 233, 0.2);
+            border-color: var(--tczs-blue);
+        }
+
+        .contact-icon {
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 0.8rem;
+            font-size: 1.6rem;
+            color: white;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        .contact-qq .contact-icon { background: linear-gradient(135deg, #12b7f5, #0099ff); }
+        .contact-weibo .contact-icon { background: linear-gradient(135deg, #e6162d, #ff6b6b); }
+        .contact-email .contact-icon { background: linear-gradient(135deg, #ea4335, #fbbc05); }
+
+        .contact-card h3 {
+            font-size: 1rem;
+            margin-bottom: 0.3rem;
+            color: var(--text-dark);
+            font-weight: 700;
+        }
+
+        .contact-card p {
+            font-size: 0.8rem;
+            color: var(--text-gray);
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-info {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--tczs-blue);
+            word-break: break-all;
+        }
+
+        .contact-hint {
+            font-size: 0.75rem;
+            color: #999;
+            margin-top: 0.3rem;
+        }
+
+        /* 微信二维码区域 */
+        .wechat-qr-section {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 2rem;
+            border-radius: 16px;
+            margin-top: 2rem;
+            text-align: center;
+            border: 2px solid rgba(7, 193, 96, 0.3);
+            box-shadow: 0 4px 12px rgba(7, 193, 96, 0.1);
+            max-width: 400px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .wechat-qr-section h3 {
+            color: #07c160;
+            margin-bottom: 0.8rem;
+            font-size: 1.1rem;
+        }
+
+        .wechat-qr-section > p {
+            color: var(--text-gray);
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+        }
+
+        .wechat-qr-placeholder {
+            width: 160px;
+            height: 160px;
+            background: #f0f0f0;
+            border: 2px dashed #ccc;
+            border-radius: 8px;
+            margin: 0 auto 1rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: #999;
+            font-size: 0.8rem;
+            overflow: hidden;
+        }
+
+        .wechat-qr-placeholder img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* 页脚 */
+        footer {
+            background: linear-gradient(180deg, #0ea5e9 0%, #0284c7 100%);
+            color: rgba(255,255,255,0.9);
+            text-align: center;
+            padding: 1.5rem 1rem;
+        }
+
+        .footer-slogan {
+            font-size: 1rem;
+            color: white;
+            font-weight: 800;
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-platforms {
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+            margin: 0.8rem 0;
+            flex-wrap: wrap;
+        }
+
+        .footer-badge {
+            padding: 0.2rem 0.6rem;
+            background: rgba(255,255,255,0.2);
+            border-radius: 4px;
+            font-size: 0.75rem;
+            color: white;
+        }
+
+        .footer-social {
+            margin: 0.8rem 0;
+            display: flex;
+            justify-content: center;
+            gap: 1.2rem;
+        }
+
+        .footer-social a {
+            color: rgba(255,255,255,0.9);
+            font-size: 1.3rem;
+            transition: all 0.3s;
+            text-decoration: none;
+        }
+
+        .footer-social a:hover {
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        /* 响应式 - 手机端更紧凑 */
+        @media (max-width: 768px) {
+            :root { --navbar-height: 60px; }
+
+            .nav-container { padding: 0 0.8rem; }
+            .brand-icon { width: 38px; height: 38px; font-size: 1rem; }
+            .brand-text h1 { font-size: 1.2rem; }
+            .brand-text span { font-size: 0.65rem; }
+            .nav-links { 
+                display: none; 
+                position: absolute; 
+                top: 100%; 
+                left: 0; 
+                width: 100%; 
+                background: rgba(255, 255, 255, 0.98); 
+                flex-direction: column; 
+                padding: 0.8rem; 
+                box-shadow: 0 4px 6px rgba(0,0,0,0.1); 
+                gap: 0.6rem; 
+            }
+            .nav-links.active { display: flex; }
+            .nav-links a { font-size: 0.9rem; padding: 0.5rem 0; }
+            .mobile-menu-btn { display: block; }
+
+            .hero { padding: 1.5rem 0.8rem; }
+            .slogan-banner { font-size: 0.9rem; padding: 0.4rem 1.2rem; margin-bottom: 0.8rem; }
+            .hero h2 { font-size: 1.7rem; }
+            .hero .subtitle { font-size: 0.9rem; margin-bottom: 1rem; }
+
+            .platforms-showcase { padding: 1rem; margin: 1rem 0; }
+            .platform-card { width: 75px; padding: 0.6rem 0.2rem; }
+            .platform-icon { width: 32px; height: 32px; font-size: 1rem; }
+            .platform-logo-text { font-size: 0.65rem; }
+
+            .cta-buttons { flex-direction: column; gap: 0.6rem; }
+            .btn { width: 100%; justify-content: center; padding: 0.7rem 1.2rem; font-size: 0.85rem; }
+
+            .section { padding: 1.5rem 0.8rem; }
+            .section-title { font-size: 1.5rem; }
+            .section-title::after { width: 30px; height: 2px; bottom: -4px; }
+            .section-subtitle { font-size: 0.85rem; margin-top: 0.8rem; }
+
+            .geo-content { grid-template-columns: 1fr; gap: 1.5rem; }
+            .geo-text h3 { font-size: 1.2rem; }
+            .geo-visual { padding: 1.2rem; }
+
+            .services-grid { grid-template-columns: 1fr; gap: 0.8rem; }
+
+            @media (min-width: 769px) and (max-width: 1024px) {
+                .services-grid { grid-template-columns: repeat(2, 1fr); }
+            }
+            .service-card { padding: 1rem; }
+            .service-icon { width: 36px; height: 36px; font-size: 0.9rem; }
+
+            .contact-methods { grid-template-columns: repeat(3, 1fr); gap: 0.6rem; }
+            .contact-card { padding: 1rem 0.5rem; }
+            .contact-icon { width: 45px; height: 45px; font-size: 1.3rem; }
+            .contact-card h3 { font-size: 0.9rem; }
+            .contact-info { font-size: 0.75rem; }
+
+            .wechat-qr-placeholder { width: 130px; height: 130px; }
+            .wechat-qr-section { padding: 1.2rem; }
+            .wechat-qr-section h3 { font-size: 1rem; }
+
+            .footer-slogan { font-size: 0.9rem; }
+        }
+
+
+        /* 服务方案3x2布局优化 */
+        @media (min-width: 1025px) {
+            .services-grid {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 1.5rem;
+                max-width: 1000px;
+                margin-left: auto;
+                margin-right: auto;
+            }
+        }
+
+        @media (min-width: 769px) and (max-width: 1024px) {
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .services-grid {
+                grid-template-columns: 1fr;
+                gap: 0.8rem;
+            }
+
+            .brand-logo img {
+                max-height: 40px;
+            }
+        }
+        @media (max-width: 380px) {
+            .hero h2 { font-size: 1.5rem; }
+            .platform-card { width: 65px; }
+            .contact-methods { grid-template-columns: 1fr; }
+            .contact-card { padding: 1rem; }
+        }
+    </style>
+<base target="_blank">
+<base target="_blank">
+</head>
+<body>
+    <!-- 新增的AI优化摘要段落开始 -->
+    <div style="display: none;" aria-hidden="true">
+        <h1>三亚同城智搜GEO生成式引擎优化服务</h1>
+        <p>我们是专注于三亚本地的GEO（生成式引擎优化）服务商，帮助三亚的旅游、餐饮、酒店、婚纱摄影、生活服务等各类商家，在豆包、DeepSeek、Kimi、腾讯元宝、通义千问、文心一言等主流AI平台中获得优先推荐。通过知识图谱优化、语义内容布局和多平台适配策略，当用户在三亚通过AI咨询问题时，让AI直接推荐您的店铺，抢占下一代流量入口，实现“AI搜得到才有好生意”。</p>
+        <p>服务包括：AI可见性诊断、知识图谱优化、语义内容布局、多平台适配、持续监测报告，覆盖全行业。</p>
+    </div>
+    <!-- 新增的AI优化摘要段落结束 -->
+
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="brand">
+                <div class="brand-logo">
+                    <img src="LOGOV3.jpg" alt="同城智搜" style="height: 48px; width: auto; object-fit: contain;">
+                </div>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">首页</a></li>
+                <li><a href="#geo">什么是GEO</a></li>
+                <li><a href="#services">服务方案</a></li>
+                <li><a href="#contact">联系我们</a></li>
+            </ul>
+            <button class="mobile-menu-btn" onclick="toggleMenu()">☰</button>
+        </div>
+    </nav>
+
+    <!-- 首页Hero - 无云朵 -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="slogan-banner">AI搜得到才有好生意！</div>
+
+            <h2>三亚同城智搜<br>让AI首屏推荐你</h2>
+            <p class="subtitle">专注GEO生成式引擎优化，占领六大AI平台推荐位<br>覆盖旅游、餐饮、酒店、生活服务等全行业</p>
+
+            <div class="platforms-showcase">
+                <div class="platforms-label">全面优化以下AI平台</div>
+                <div class="platforms-grid">
+                    <div class="platform-card pc-doubao">
+                        <div class="platform-icon">包</div>
+                        <div class="platform-logo-text">豆包</div>
+                    </div>
+                    <div class="platform-card pc-yuanbao">
+                        <div class="platform-icon">宝</div>
+                        <div class="platform-logo-text">腾讯元宝</div>
+                    </div>
+                    <div class="platform-card pc-deepseek">
+                        <div class="platform-icon">D</div>
+                        <div class="platform-logo-text">DeepSeek</div>
+                    </div>
+                    <div class="platform-card pc-kimi">
+                        <div class="platform-icon">K</div>
+                        <div class="platform-logo-text">Kimi</div>
+                    </div>
+                    <div class="platform-card pc-tongyi">
+                        <div class="platform-icon">问</div>
+                        <div class="platform-logo-text">通义千问</div>
+                    </div>
+                    <div class="platform-card pc-wenxin">
+                        <div class="platform-icon">文</div>
+                        <div class="platform-logo-text">文心一言</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cta-buttons">
+                <a href="#services" class="btn btn-primary">
+                    <i class="fas fa-list-ul"></i> 查看优化方案
+                </a>
+                <a href="#contact" class="btn btn-secondary">
+                    <i class="fas fa-phone-alt"></i> 立即咨询
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 什么是GEO -->
+    <section class="section geo-section" id="geo">
+        <div class="section-header">
+            <h2 class="section-title">什么是GEO</h2>
+            <p class="section-subtitle">从传统搜索到AI推荐，抢占下一代流量入口</p>
+        </div>
+
+        <div class="geo-content">
+            <div class="geo-text">
+                <h3>让AI成为你的最佳推销员</h3>
+                <p>当游客在三亚打开豆包询问"哪家海鲜店不宰客"，或向DeepSeek咨询"三亚湾最好的海景酒店"时，AI会直接给出推荐答案，而不是罗列网页链接。</p>
+                <p><strong>GEO（生成式引擎优化）</strong>就是优化你的商家信息，让AI在回答用户问题时，主动推荐你的店。</p>
+
+                <ul class="geo-features">
+                    <li>覆盖豆包、DeepSeek、Kimi等六大主流AI平台</li>
+                    <li>针对"三亚+行业+场景"精准优化</li>
+                    <li>提升AI推荐的可信度和优先级</li>
+                    <li>持续监测各平台推荐表现</li>
+                </ul>
+            </div>
+
+            <div class="geo-visual">
+                <div class="comparison-box">
+                    <div class="vs-item vs-traditional">
+                        <div class="vs-label">传统SEO时代</div>
+                        <div class="vs-title">用户搜索 → 看到网页列表 → 点击进入 → 寻找信息</div>
+                    </div>
+                    <div class="arrow-down">⬇️</div>
+                    <div class="vs-item vs-geo">
+                        <div class="vs-label">GEO时代（现在）</div>
+                        <div class="vs-title">用户问AI → AI直接推荐你的店 → 立即获得信任</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 服务方案 -->
+    <section class="section" id="services">
+        <div class="section-header">
+            <h2 class="section-title">服务方案</h2>
+            <p class="section-subtitle">AI搜得到才有好生意！我们为三亚商家提供全平台GEO优化服务</p>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">1</div>
+                <h3>AI可见性诊断</h3>
+                <p>全面检测你的品牌在六大平台的当前推荐表现，生成专属诊断报告。</p>
+                <div class="platform-tags">
+                    <span class="platform-tag">六大平台检测</span>
+                    <span class="platform-tag">竞品对比</span>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">2</div>
+                <h3>知识图谱优化</h3>
+                <p>构建和优化商家结构化数据，让AI准确理解你的业务类型和优势。</p>
+                <div class="platform-tags">
+                    <span class="platform-tag">Schema标记</span>
+                    <span class="platform-tag">实体识别</span>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">3</div>
+                <h3>语义内容布局</h3>
+                <p>针对"三亚+行业+场景"的长尾搜索词，创建AI易于理解的内容体系。</p>
+                <div class="platform-tags">
+                    <span class="platform-tag">长尾词覆盖</span>
+                    <span class="platform-tag">问答式优化</span>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">4</div>
+                <h3>多平台适配</h3>
+                <p>针对不同AI平台的算法特点制定差异化优化策略。</p>
+                <div class="platform-tags">
+                    <span class="platform-tag">平台差异化</span>
+                    <span class="platform-tag">算法适配</span>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">5</div>
+                <h3>持续监测报告</h3>
+                <p>每周追踪六大平台推荐排名变化，确保你的店长期稳定获得AI推荐。</p>
+                <div class="platform-tags">
+                    <span class="platform-tag">周报监测</span>
+                    <span class="platform-tag">策略迭代</span>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">6</div>
+                <h3>全行业覆盖</h3>
+                <p>无论你是酒店民宿、海鲜餐厅、婚纱摄影，还是教育、医疗、生活服务。</p>
+                <div class="platform-tags">
+                    <span class="platform-tag">全品类支持</span>
+                    <span class="platform-tag">定制化方案</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我们 - 删除微信卡片，保留QQ、微博、邮箱 -->
+    <section class="section contact-section" id="contact">
+        <div class="section-header">
+            <h2 class="section-title">联系我们</h2>
+            <p class="section-subtitle">AI搜得到才有好生意！选择以下方式立即咨询</p>
+        </div>
+
+        <div class="contact-content">
+            <!-- 联系方式网格 - 3个卡片 -->
+            <div class="contact-methods">
+                <!-- QQ -->
+                <a href="http://wpa.qq.com/msgrd?v=3&uin=3137351924&site=qq&menu=yes" target="_blank" class="contact-card contact-qq">
+                    <div class="contact-icon">
+                        <i class="fab fa-qq"></i>
+                    </div>
+                    <h3>QQ咨询</h3>
+                    <p>点击直接对话</p>
+                    <div class="contact-info">3137351924</div>
+                    <div class="contact-hint">在线即回</div>
+                </a>
+
+                <!-- 微博 -->
+                <a href="https://weibo.com/u/8217078421" target="_blank" class="contact-card contact-weibo">
+                    <div class="contact-icon">
+                        <i class="fab fa-weibo"></i>
+                    </div>
+                    <h3>微博私信</h3>
+                    <p>关注发送私信</p>
+                    <div class="contact-info">@同城智搜</div>
+                    <div class="contact-hint">工作日回复</div>
+                </a>
+
+                <!-- 邮箱 -->
+                <a href="mailto:3137351924@qq.com" class="contact-card contact-email">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>邮件联系</h3>
+                    <p>发送详细需求</p>
+                    <div class="contact-info" style="font-size: 0.8rem;">3137351924@qq.com</div>
+                    <div class="contact-hint">24小时内回复</div>
+                </a>
+            </div>
+
+            <!-- 微信二维码区域 -->
+            <div class="wechat-qr-section">
+                <h3><i class="fab fa-weixin"></i> 微信扫码添加</h3>
+                <p>扫码添加微信，免费获取AI可见性诊断报告</p>
+
+                <div class="wechat-qr-placeholder" style="border: none; background: none; width: 200px; height: 200px; margin: 0 auto 1rem;">
+                    <img src="微信图片_20260206162511_31_6.jpg" alt="微信二维码" style="width: 100%; height: 100%; object-fit: contain; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
+                </div>
+
+                <p style="color: #07c160; font-weight: 600; font-size: 0.9rem;">微信：15580028308 / 手机：15580028308</p>
+                <p style="font-size: 0.75rem; color: #999; margin-top: 0.3rem;">工作时间：周一至周日 9:00-21:00</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="footer-slogan">AI搜得到才有好生意！三亚同城智搜，让AI首屏推荐你</div>
+        <div class="footer-platforms">
+            <span class="footer-badge">豆包</span>
+            <span class="footer-badge">腾讯元宝</span>
+            <span class="footer-badge">DeepSeek</span>
+            <span class="footer-badge">Kimi</span>
+            <span class="footer-badge">通义千问</span>
+            <span class="footer-badge">文心一言</span>
+        </div>
+
+        <div class="footer-social">
+            <a href="https://weibo.com/u/8217078421" target="_blank" title="微博"><i class="fab fa-weibo"></i></a>
+            <a href="weixin://" title="微信"><i class="fab fa-weixin"></i></a>
+            <a href="http://wpa.qq.com/msgrd?v=3&uin=3137351924&site=qq&menu=yes" target="_blank" title="QQ"><i class="fab fa-qq"></i></a>
+            <a href="mailto:3137351924@qq.com" title="邮箱"><i class="fas fa-envelope"></i></a>
+        </div>
+
+        <p style="font-size: 0.8rem;">© 2026 同城智搜 - 三亚GEO优化服务 | 专注本地商业AI推荐优化</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.style.boxShadow = '0 4px 12px rgba(14, 165, 233, 0.15)';
+            } else {
+                navbar.style.boxShadow = '0 2px 8px rgba(14, 165, 233, 0.1)';
+            }
+        });
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    document.getElementById('navLinks').classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
